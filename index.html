@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>GINGER AND GARLIC</title>
+    <link rel="stylesheet" href="stylee.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="app">
+        <header class="main-header">
+            <div class="brand-info">
+                <h1>GINGER AND GARLIC</h1>
+                <p>Taste the Tradition</p>
+            </div>
+            <div class="search-container">
+                <i class="fas fa-search search-icon"></i>
+                <input type="text" id="menu-search" placeholder="Search for dishes...">
+            </div>
+        </header>
+
+        <main id="home-view" class="view">
+            <div id="category-grid" class="category-grid"></div>
+        </main>
+
+        <main id="category-view" class="view" style="display: none; opacity: 0;">
+            <div class="category-header">
+                <button id="back-btn" class="back-btn"><i class="fas fa-arrow-left"></i></button>
+                <h2 id="category-title">Category</h2>
+            </div>
+            <div id="items-container" class="items-container"></div>
+        </main>
+
+        <footer>
+            <div class="review-section">
+                <a href="#" target="_blank" class="glow-btn-yellow">
+                    <i class="fas fa-star"></i> RATE US ON GOOGLE
+                </a>
+            </div>
+            <p>&copy; 2026 Ginger and Garlic. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
